@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="foodnest.css">
+
+    <title>FoodNest - Delicious Food Delivered</title>
+    
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FoodNest 👑</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <div class="cart-icon">
+        🛒
+     <span class="cart-count">0</span>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to FoodNest</h1>
+            <p>Delicious food delivered to your doorstep in minutes</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="order-now-button">Order Now</a>
+                <a href="#features" class="cta-button">Explore </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Popular Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="lasanipizapic.png" alt="" width="200px" height="180px"></div>
+                    <div class="menu-item-content">
+                        <h3>Margherita Pizza🍕</h3>
+                        <p>Fresh tomatoes, mozzarella cheese, and basil on a crispy crust</p>
+                        <div class="menu-item-footer">
+                            <div class="price">Rs. 1250</div>
+                            <button class="add-to-cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="burger.png" alt="" width="200px" height="180px"></div>
+                    <div class="menu-item-content">
+                        <h3>Chicken Burger🍔</h3>
+                        <p>Juicy grilled chicken with lettuce, tomato, and special sauce</p>
+                        <div class="menu-item-footer">
+                            <div class="price">Rs. 699</div>
+                            <button class="add-to-cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="chickenkurry.png" alt="" width="200px" height="180px"></div>
+                    <div class="menu-item-content">
+                        <h3>Chicken Karahi🍛</h3>
+                        <p>Traditional Pakistani chicken karahi with fresh spices and herbs</p>
+                        <div class="menu-item-footer">
+                            <div class="price">Rs. 1299</div>
+                            <button class="add-to-cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="pngimg.com - pasta_PNG80.png" alt="" width="200px" height="180px"></div>
+                    <div class="menu-item-content">
+                        <h3>Pasta Alfredo🍝</h3>
+                        <p>Creamy pasta with parmesan cheese and grilled chicken</p>
+                        <div class="menu-item-footer">
+                            <div class="price">Rs. 799</div>
+                            <button class="add-to-cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="menu-item food-item">
+            <div class="menu-item-image"><img src="buttkurry.png" alt="" width="262px" height="244px"></div>
+            <div class="menu-item-content">
+                <h3>Butter Chicken🍗</h3>
+                <p>Tender chicken pieces in rich creamy tomato gravy with butter</p>
+                <div class="menu-item-footer">
+                    <div class="price">Rs. 1400</div>
+                    <button class="add-to-cart-button">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+         <div class="menu-item food-item">
+            <div class="menu-item-image"><img src="muttonkurry.png" alt="" width="230px" height="200px"></div>
+            <div class="menu-item-content">
+                <h3>Mutton Karahi🥘</h3>
+                <p>Spicy mutton curry cooked with tomatoes, green chilies, and ginger</p>
+                <div class="menu-item-footer">
+                    <div class="price">Rs. 2500</div>
+                    <button class="add-to-cart-button">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        
+
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="pngimg.com - cake_PNG13095.png" alt="" width="200px" height="180px"></div>
+                    <div class="menu-item-content">
+                        <h3>Chocolate Cake🍰</h3>
+                        <p>Rich chocolate cake with layers of cream and chocolate chips</p>
+                        <div class="menu-item-footer">
+                            <div class="price">Rs. 1600</div>
+                            <button class="add-to-cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="menu-item">
+                 <div class="menu-item-image"><img src="salad.png"width="200px" height="180px"></div>
+            <div class="menu-item-content">
+                <h3>Caesar Salad🥗</h3>
+                <p>Romaine lettuce with grilled chicken, parmesan, and Caesar dressing</p>
+                <div class="menu-item-footer">
+                    <div class="price">Rs. 399</div>
+                    <button class="add-to-cart-button">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="freshjuice.png"width="250px" height="180px"></div>
+                    <div class="menu-item-content">
+                        <h3>Fresh Juice🥤</h3>
+                        <p>Fresh seasonal fruit juices made with 100% natural ingredients</p>
+                        <div class="menu-item-footer">
+                            <div class="price">Rs. 299</div>
+                            <button class="add-to-cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"><img src="coffee.png"width="180px" height="180px"></div>
+                    <div class="menu-item-content">
+                                   
+                <h3>Coffee☕</h3>
+                <p>Traditional finely ground coffee boiled with sugar and cardamom</p>
+                <div class="menu-item-footer">
+                    <div class="price">Rs. 350</div>
+                    <button class="add-to-cart-button">Add to Cart</button>
+
+                        </div>
+                    </div>
+                </div>
+               <div class="menu-item food-item">
+            <div class="menu-item-image"><img src="kulfifaloda.png"width="240px" height="180px"></div>
+            <div class="menu-item-content">
+                <h3>Kulfi Falooda🍨</h3>
+                <p>Traditional ice cream with vermicelli, rose syrup, and basil seeds</p>
+                <div class="menu-item-footer">
+                    <div class="price">Rs. 299</div>
+                    <button class="add-to-cart-button">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+                
+                
+              
+                <div class="menu-item">
+            <div class="menu-item-image"><img src="kashmirit.png"width="240px" height="180px"></div>
+            <div class="menu-item-content">
+                <h3>Kashmiri Chai🍵</h3>
+                <p>Traditional tea with saffron, almonds, and aromatic spices</p>
+                <div class="menu-item-footer">
+                    <div class="price">Rs. 300</div>
+                    <button class="add-to-cart-button">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose FoodNest?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Get your food delivered in 30 minutes or less with our lightning-fast delivery service.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍳</div>
+                    <h3>Quality Food</h3>
+                    <p>Fresh ingredients and expert chefs ensure every meal is prepared to perfection.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💳</div>
+                    <h3>Easy Payment</h3>
+                    <p>Multiple payment options including cash, card, and digital wallets for your convenience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile App</h3>
+                    <p>Order easily through our user-friendly mobile app available on iOS and Android.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Top Rated</h3>
+                    <p>Join thousands of satisfied customers who rate us 5 stars for quality and service.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏠</div>
+                    <h3>Home Delivery</h3>
+                    <p>Enjoy restaurant-quality meals in the comfort of your own home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2>About FoodNest</h2>
+            <p>FoodNest is Pakistan's premier food delivery service, connecting hungry customers with the best restaurants in their area. Since our founding, we've been committed to delivering not just food, but experiences that bring people together. Our platform features a diverse range of cuisines from local Pakistani favorites to international delights, all delivered with speed, quality, and care.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="add-to-cart-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 FoodNest. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">Twitter</a>
+                <a href="#" class="social-link">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
